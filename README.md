@@ -1,4 +1,4 @@
-# @appneural/plugin-analytics
+# @appneural/cli-plugin-analytics
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides AI-powered analytics tools for the Appneural platform. It e
 ## Installation
 
 ```bash
-npm add @appneural/plugin-analytics
+npm add @appneural/cli-plugin-analytics
 ```
 
 ## Available Commands (using anx tools)
