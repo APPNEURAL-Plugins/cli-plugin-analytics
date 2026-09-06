@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides AI-powered analytics tools for the Appneural platform. It enables users to collect, process, and visualize analytics data for better decision-making and insights.
+This plugin provides AI-powered analytics tools for the APPNEURAL platform. It enables users to collect, process, and visualize analytics data for better decision-making and insights.
 
 ## Benefits
 
